@@ -1,0 +1,22 @@
+{
+  "atualizadoEm": "2026-12-06",
+  "avisos": [
+    { "titulo": "Bem-vindo ao Paróquia Sem Papel", "texto": "Aviso de exemplo. Edite o arquivo data/conteudo.json para publicar os avisos da semana.", "data": "2026-12-06" },
+    { "titulo": "Ecologia Integral", "texto": "Cada folha economizada é um gesto de cuidado com a casa comum.", "data": "2026-12-06" }
+  ],
+  "liturgia": {
+    "titulo": "Liturgia do domingo (exemplo)",
+    "itens": [
+      { "rotulo": "Primeira leitura", "texto": "Texto de exemplo. Substitua pela leitura do dia." },
+      { "rotulo": "Salmo", "texto": "Texto de exemplo. Substitua pelo salmo do dia." },
+      { "rotulo": "Evangelho", "texto": "Texto de exemplo. Substitua pelo evangelho do dia." }
+    ]
+  },
+  "cantos": [
+    { "titulo": "Canto de exemplo", "letra": "Substitua pela letra do canto.\nUse quebras de linha para separar os versos." }
+  ],
+  "horarios": [
+    { "dia": "Domingo", "hora": "Exemplo: 08h e 19h" },
+    { "dia": "Secretaria", "hora": "Exemplo: seg a sex, 8h às 17h" }
+  ]
+}

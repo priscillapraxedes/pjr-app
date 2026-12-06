@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6b4f">
+<meta name="description" content="Paróquia Sem Papel: boletim, avisos, liturgia e formulários digitais da Paróquia Jesus Ressuscitado.">
+<title>Paróquia Sem Papel</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <h1 id="nomeParoquia">Paróquia Sem Papel</h1>
+  <small>Menos papel, mais cuidado com a casa comum</small>
+</header>
+<nav class="abas" id="abas">
+  <a href="#/inicio" data-r="inicio">Avisos</a>
+  <a href="#/liturgia" data-r="liturgia">Liturgia</a>
+  <a href="#/cantos" data-r="cantos">Cantos</a>
+  <a href="#/intencao" data-r="intencao">Intenção de missa</a>
+  <a href="#/dizimo" data-r="dizimo">Dízimo</a>
+  <a href="#/secretaria" data-r="secretaria">Secretaria</a>
+  <a href="#/qrcodes" data-r="qrcodes">QR Codes</a>
+</nav>
+<main id="app" aria-live="polite">Carregando…</main>
+<footer id="rodape"></footer>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
