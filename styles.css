@@ -1,10 +1,12 @@
-:root{--verde:#2f6b4f;--verde-esc:#1f4a37;--verde-cl:#e6f2eb;--ouro:#c9a24a;--txt:#1d2a24;--mut:#5b6b63;--bg:#f7f9f8;--card:#fff;--bd:#dbe5df;--erro:#b3261e}
+:root{--verde:#1f5fa8;--verde-esc:#143f73;--verde-cl:#e6eff9;--ouro:#c9a24a;--txt:#1d2a24;--mut:#5b6b63;--bg:#f7f9f8;--card:#fff;--bd:#dbe5df;--erro:#b3261e}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5;font-size:17px}
 header.topo{background:var(--verde);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5}
+header.topo{display:flex;align-items:center;gap:12px}
+header.topo .logo{width:48px;height:48px;border-radius:50%;background:#fff;padding:2px;object-fit:cover;flex:none}
 header.topo h1{margin:0;font-size:1.1rem}
 header.topo small{opacity:.85}
-nav.abas{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--bd);position:sticky;top:60px;z-index:4}
+nav.abas{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--bd);position:sticky;top:72px;z-index:4}
 nav.abas a{white-space:nowrap;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--verde-esc);background:var(--verde-cl);font-weight:600;font-size:.95rem}
 nav.abas a.ativa{background:var(--verde);color:#fff}
 main{max-width:760px;margin:0 auto;padding:16px}
@@ -21,7 +23,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--verde);border-co
 .btn.sec{background:var(--verde-cl);color:var(--verde-esc)}
 .btn.perigo{background:#fbeaea;color:var(--erro)}
 .aviso{background:#fff8e6;border:1px solid #ecd9a0;border-radius:10px;padding:10px 12px;font-size:.9rem;margin:10px 0}
-.ok{background:var(--verde-cl);border:1px solid #b6d8c4;border-radius:10px;padding:10px 12px;margin-top:12px}
+.ok{background:var(--verde-cl);border:1px solid #b3cde8;border-radius:10px;padding:10px 12px;margin-top:12px}
 table{width:100%;border-collapse:collapse;font-size:.9rem}
 th,td{border-bottom:1px solid var(--bd);padding:8px 6px;text-align:left;vertical-align:top}
 .grid-qr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
